@@ -101,6 +101,77 @@ export const mockSchematic: SchematicData = {
     touchpoints: [fullData.plans[0].touchpoints[0]], // Only first touchpoint
 };
 
+// List of all visual schematics for the landing page
+export interface SchematicListItem {
+    id: number;
+    name: string;
+    startMonth: string;
+    startYear: number;
+    endMonth: string;
+    endYear: number;
+    status: 'draft' | 'approval' | 'approved' | 'published';
+    assignee: User;
+    commentCount: number;
+}
+
+export const mockSchematicsList: SchematicListItem[] = [
+    {
+        id: 11,
+        name: 'February-2025',
+        startMonth: 'February',
+        startYear: 2025,
+        endMonth: 'February',
+        endYear: 2025,
+        status: 'draft',
+        assignee: mockUsers[0],
+        commentCount: 5,
+    },
+    {
+        id: 10,
+        name: 'January-2025',
+        startMonth: 'January',
+        startYear: 2025,
+        endMonth: 'January',
+        endYear: 2025,
+        status: 'published',
+        assignee: mockUsers[1],
+        commentCount: 12,
+    },
+    {
+        id: 12,
+        name: 'March-2025',
+        startMonth: 'March',
+        startYear: 2025,
+        endMonth: 'March',
+        endYear: 2025,
+        status: 'approval',
+        assignee: mockUsers[2],
+        commentCount: 3,
+    },
+    {
+        id: 9,
+        name: 'December-2024',
+        startMonth: 'December',
+        startYear: 2024,
+        endMonth: 'December',
+        endYear: 2024,
+        status: 'published',
+        assignee: mockUsers[0],
+        commentCount: 8,
+    },
+    {
+        id: 13,
+        name: 'Q2-2025',
+        startMonth: 'April',
+        startYear: 2025,
+        endMonth: 'June',
+        endYear: 2025,
+        status: 'draft',
+        assignee: mockUsers[1],
+        commentCount: 0,
+    },
+];
+
 // Helper function to organize comments into threads
 export const organizeCommentsIntoThreads = (comments: Comment[]): Comment[] => {
     const commentMap = new Map<string, Comment>();

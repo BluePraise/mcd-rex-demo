@@ -1,5 +1,5 @@
 import { useState, useEffect, useCallback } from 'react';
-import type { Comment, CreateCommentInput, UpdateCommentInput, User } from '../types';
+import type { Comment, CreateCommentInput, UpdateCommentInput } from '../types';
 import { initialComments, organizeCommentsIntoThreads, currentUser } from '../data/mockData';
 
 const STORAGE_KEY = 'rex-comments';

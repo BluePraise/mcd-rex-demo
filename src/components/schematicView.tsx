@@ -1,11 +1,13 @@
 import React, { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { mockSchematic } from '../data/mockData';
-// import { getCampaignStatus, formatDateShort, getStatusColor } from '../utils/dateHelpers';
+import { getCampaignStatus, formatDateShort, getStatusColor } from '../utils/dateHelpers';
 import CommentsList from './comments/CommentsList';
 import { useComments } from '../hooks/useComments';
 import type { Place, RotationBox } from '../types';
 
 const SchematicView: React.FC = () => {
+  const navigate = useNavigate();
   const [selectedPlace, setSelectedPlace] = useState<{ touchpointId: number; placeId: number } | null>(null);
   const touchpoint = mockSchematic.touchpoints[0];
 
@@ -113,9 +115,18 @@ const SchematicView: React.FC = () => {
     <div className="schematic-view">
       <header className="schematic-header">
         <div className="schematic-header__content">
-          <h1 className="schematic-header__title">
-            Campaign Schematic: {mockSchematic.month} {mockSchematic.year}
-          </h1>
+          <div className="schematic-header__title-wrapper">
+            <button
+              className="back-button"
+              onClick={() => navigate('/')}
+              aria-label="Back to schematics list"
+            >
+              ← Back
+            </button>
+            <h1 className="schematic-header__title">
+              Campaign Schematic: {mockSchematic.month} {mockSchematic.year}
+            </h1>
+          </div>
           <div className="schematic-header__meta">
             <span className="schematic-header__daypart">{mockSchematic.daypart}</span>
             <span className="schematic-header__status schematic-header__status--draft">

@@ -1,0 +1,187 @@
+{
+  "data": {
+    "id": 11,
+    "month": "February",
+    "year": 2025,
+    "daypart": "All Day",
+    "status": "Draft",
+    "plans": [
+      {
+        "touchpoints": [
+          {
+            "id": 421,
+            "touchpointName": "Readerboard",
+            "places": [
+              {
+                "id": 2101,
+                "placeName": "Exterior Readerboard",
+                "isPrint": false,
+                "subPlaces": [],
+                "rotationBoxes": [
+                  {
+                    "id": 3001,
+                    "placementTemplateDate": {
+                      "id": 4001,
+                      "zone": "Exterior",
+                      "elementName": "Main Readerboard",
+                      "daypart": "All Day",
+                      "stage": null,
+                      "startDate": "2025-02-01",
+                      "endDate": "2025-02-14",
+                      "campaigns": [
+                        {
+                          "id": 5001,
+                          "name": "Valentine's Day McFlurry",
+                          "goLiveDate": "2025-02-01",
+                          "exitDate": "2025-02-14",
+                          "category": {
+                            "id": 6001,
+                            "name": "Seasonal",
+                            "color": "#FF6B9D"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "id": 3002,
+                    "placementTemplateDate": {
+                      "id": 4002,
+                      "zone": "Exterior",
+                      "elementName": "Main Readerboard",
+                      "daypart": "All Day",
+                      "stage": null,
+                      "startDate": "2025-02-15",
+                      "endDate": "2025-02-28",
+                      "campaigns": [
+                        {
+                          "id": 5002,
+                          "name": "Big Mac Bundle",
+                          "goLiveDate": "2025-02-15",
+                          "exitDate": "2025-02-28",
+                          "category": {
+                            "id": 6002,
+                            "name": "Value",
+                            "color": "#4CAF50"
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "id": 2102,
+                "placeName": "Window Posters",
+                "isPrint": true,
+                "subPlaces": [],
+                "rotationBoxes": [
+                  {
+                    "id": 3003,
+                    "placementTemplateDate": {
+                      "id": 4003,
+                      "zone": "Exterior",
+                      "elementName": "Window Display",
+                      "daypart": "All Day",
+                      "stage": null,
+                      "startDate": "2025-02-01",
+                      "endDate": "2025-02-28",
+                      "campaigns": [
+                        {
+                          "id": 5003,
+                          "name": "McCafé Winter Warmers",
+                          "goLiveDate": "2025-02-01",
+                          "exitDate": "2025-02-28",
+                          "category": {
+                            "id": 6003,
+                            "name": "Beverage",
+                            "color": "#795548"
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "id": 3004,
+                    "placementTemplateDate": null
+                  }
+                ]
+              },
+              {
+                "id": 2103,
+                "placeName": "Readerboard Print",
+                "isPrint": true,
+                "subPlaces": [
+                  {
+                    "id": 2201,
+                    "subPlaceName": "Campaign 1",
+                    "isPrint": true,
+                    "rotationBoxes": [
+                      {
+                        "id": 3005,
+                        "placementTemplateDate": {
+                          "id": 4005,
+                          "zone": "Exterior",
+                          "elementName": "Readerboard Print",
+                          "daypart": "All Day",
+                          "stage": "Production",
+                          "startDate": "2025-01-15",
+                          "endDate": "2025-02-15",
+                          "campaigns": [
+                            {
+                              "id": 5004,
+                              "name": "Filet-O-Fish Friday",
+                              "goLiveDate": "2025-01-15",
+                              "exitDate": "2025-02-15",
+                              "category": {
+                                "id": 6004,
+                                "name": "Limited Time",
+                                "color": "#2196F3"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "id": 2202,
+                    "subPlaceName": "Campaign 2",
+                    "isPrint": true,
+                    "rotationBoxes": [
+                      {
+                        "id": 3006,
+                        "placementTemplateDate": {
+                          "id": 4006,
+                          "zone": "Exterior",
+                          "elementName": "Readerboard Print",
+                          "daypart": "All Day",
+                          "stage": "Design",
+                          "startDate": "2025-02-10",
+                          "endDate": "2025-03-10",
+                          "campaigns": [
+                            {
+                              "id": 5005,
+                              "name": "Shamrock Shake Returns",
+                              "goLiveDate": "2025-02-10",
+                              "exitDate": "2025-03-10",
+                              "category": {
+                                "id": 6001,
+                                "name": "Seasonal",
+                                "color": "#FF6B9D"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
